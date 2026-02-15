@@ -42,6 +42,10 @@ components:
     - name: gitignore
       file: resources/.gitignore
       description: Standard Python .gitignore
+      checksum: sha256:c1c646fcbaf6a3fa7c697c89266e90f85cfc6286acbd2016ec69c3bd7f46353c
+      size: 876
     - name: pyproject-template
       file: resources/pyproject-template.toml
       description: Starter pyproject.toml with modern Python tooling
+      checksum: sha256:ea16fcdbd483560b2a5b7fd92fac116cf1bbb081ac9f99c70a51955abd9b2527
+      size: 1653
