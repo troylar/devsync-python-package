@@ -35,7 +35,7 @@ This package contains a curated set of instructions, tools, and resources for Py
 
 ### Prerequisites
 
-Install DevSync (the `aiconfig` CLI):
+Install DevSync (the `devsync` CLI):
 
 ```bash
 pip install devsync
@@ -46,7 +46,7 @@ pip install devsync
 From your project root, run:
 
 ```bash
-aiconfig package install ./devsync-python-package --ide claude
+devsync package install ./devsync-python-package --ide claude
 ```
 
 To install from a cloned copy or local path, point to the directory containing `ai-config-kit-package.yaml`.
@@ -57,13 +57,13 @@ If files already exist in your project, you can control behavior with the `--con
 
 ```bash
 # Skip existing files (default)
-aiconfig package install ./devsync-python-package --ide claude --conflict skip
+devsync package install ./devsync-python-package --ide claude --conflict skip
 
 # Overwrite existing files
-aiconfig package install ./devsync-python-package --ide claude --conflict overwrite
+devsync package install ./devsync-python-package --ide claude --conflict overwrite
 
 # Rename new files to avoid conflicts
-aiconfig package install ./devsync-python-package --ide claude --conflict rename
+devsync package install ./devsync-python-package --ide claude --conflict rename
 ```
 
 ### Force Reinstall
@@ -71,7 +71,7 @@ aiconfig package install ./devsync-python-package --ide claude --conflict rename
 To reinstall all components even if the package is already tracked:
 
 ```bash
-aiconfig package install ./devsync-python-package --ide claude --force
+devsync package install ./devsync-python-package --ide claude --force
 ```
 
 ## IDE Compatibility
@@ -91,13 +91,13 @@ This package is designed primarily for Claude Code, which supports all component
 List installed packages:
 
 ```bash
-aiconfig package list
+devsync package list
 ```
 
 Uninstall the package:
 
 ```bash
-aiconfig package uninstall python-dev-kit
+devsync package uninstall python-dev-kit
 ```
 
 ## License
