@@ -1,0 +1,47 @@
+name: python-dev-kit
+version: 1.0.0
+description: Python development standards, tooling, and automation for Claude Code
+author: DevSync Examples
+license: MIT
+namespace: troylar/devsync-python-package
+
+components:
+  instructions:
+    - name: python-style
+      file: instructions/python-style.md
+      description: Python coding style with type hints, black, ruff, and modern patterns
+      tags: [python, style, formatting]
+    - name: pytest-patterns
+      file: instructions/pytest-patterns.md
+      description: pytest best practices including fixtures, parametrize, and conftest
+      tags: [python, testing, pytest]
+    - name: fastapi-conventions
+      file: instructions/fastapi-conventions.md
+      description: FastAPI project structure, routing, and dependency injection patterns
+      tags: [python, fastapi, api]
+
+  mcp_servers:
+    - name: filesystem
+      file: mcp/filesystem.json
+      description: Filesystem MCP server for project file navigation
+      credentials: []
+
+  hooks:
+    - name: pre-commit
+      file: hooks/pre-commit.sh
+      description: Run ruff and black checks before each commit
+      hook_type: pre-commit
+
+  commands:
+    - name: test
+      file: commands/test.md
+      description: Run pytest with coverage reporting
+      command_type: slash
+
+  resources:
+    - name: gitignore
+      file: resources/.gitignore
+      description: Standard Python .gitignore
+    - name: pyproject-template
+      file: resources/pyproject-template.toml
+      description: Starter pyproject.toml with modern Python tooling
